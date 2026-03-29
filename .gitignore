@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.vite/
+.cache/
+.temp/
+tmp/
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*.log
+*.tsbuildinfo
+.env*
+!.env.example
